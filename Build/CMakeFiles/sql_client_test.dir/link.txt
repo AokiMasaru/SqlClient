@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/sql_client_test.dir/tests/sql_client_test.cpp.o -o sql_client_test  libsql_client_lib.a lib/libgtest_main.a /usr/lib/x86_64-linux-gnu/libodbc.so lib/libgtest.a 

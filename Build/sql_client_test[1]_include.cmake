@@ -1,0 +1,5 @@
+if(EXISTS "/home/aokim/ドキュメント/会社/SQLhandler/Build/sql_client_test[1]_tests.cmake")
+  include("/home/aokim/ドキュメント/会社/SQLhandler/Build/sql_client_test[1]_tests.cmake")
+else()
+  add_test(sql_client_test_NOT_BUILT sql_client_test_NOT_BUILT)
+endif()

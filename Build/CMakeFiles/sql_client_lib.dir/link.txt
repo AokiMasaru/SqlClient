@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsql_client_lib.a CMakeFiles/sql_client_lib.dir/src/sql_client.cpp.o
+/usr/bin/ranlib libsql_client_lib.a

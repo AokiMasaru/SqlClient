@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/sql_client.dir/src/main.cpp.o -o sql_client  libsql_client_lib.a /usr/lib/x86_64-linux-gnu/libodbc.so 
